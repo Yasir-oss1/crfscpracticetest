@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>CRFSC Practice Test | Free PAL & RPAL Exam Prep Canada</title>
+  <meta name="description" content="Canada's leading free platform for CRFSC and CFSC exam preparation. 700+ practice questions, mock exams, detailed explanations. No sign-up required.">
+  <meta name="keywords" content="CRFSC Practice Test, Canadian Firearms Safety Course, PAL exam prep, RPAL practice, free CFSC test">
+  <meta name="author" content="CRFSCPracticeTest.com">
+  <!-- Google Fonts for clean modern typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f6f9fc;
+      color: #1a2c3e;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header / nav */
+    .navbar {
+      background: #0b2b3b;
+      color: white;
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .nav-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .logo a {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: white;
+      text-decoration: none;
+      letter-spacing: -0.3px;
+    }
+    .logo span {
+      color: #ffb347;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+    }
+    .nav-links a {
+      color: #eef4ff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      color: #ffb347;
+    }
+    .btn-outline-light {
+      border: 1px solid #ffb347;
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+      background: transparent;
+      color: white;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .btn-outline-light:hover {
+      background: #ffb347;
+      color: #0b2b3b;
+    }
+
+    /* buttons */
+    .btn-primary {
+      display: inline-block;
+      background: #e67e22;
+      color: white;
+      font-weight: 600;
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .btn-primary:hover {
+      background: #cf711f;
+      transform: translateY(-2px);
+    }
+    .btn-secondary {
+      background: #2c5f7a;
+      color: white;
+      padding: 0.7rem 1.8rem;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 500;
+      display: inline-block;
+      transition: 0.2s;
+    }
+    .btn-secondary:hover {
+      background: #1e465b;
+    }
+
+    /* hero section */
+    .hero {
+      padding: 3rem 0 2.5rem;
+      background: linear-gradient(135deg, #eef4fa 0%, #ffffff 100%);
+    }
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+    .hero-text {
+      flex: 1;
+    }
+    .hero-text h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: #0a2f44;
+      margin-bottom: 1rem;
+    }
+    .hero-highlight {
+      color: #e67e22;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 2rem;
+      margin: 1.5rem 0;
+    }
+    .stat {
+      text-align: left;
+    }
+    .stat-num {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #1e5f7a;
+    }
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    /* cards section */
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 2rem 0 1rem;
+      color: #0a2f44;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.8rem;
+      margin: 2rem 0;
+    }
+    .card {
+      background: white;
+      padding: 1.6rem;
+      border-radius: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      transition: 0.2s;
+      border: 1px solid #e2edf2;
+    }
+    .card i {
+      font-size: 2rem;
+      color: #e67e22;
+      margin-bottom: 1rem;
+    }
+    .card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+    .card p {
+      color: #3e5a6b;
+    }
+
+    /* full article */
+    .article-full {
+      background: white;
+      border-radius: 32px;
+      padding: 2rem 2rem 2.5rem;
+      margin: 2rem 0;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+      border: 1px solid #eef2f5;
+    }
+    .article-full h2 {
+      font-size: 1.9rem;
+      margin-top: 1.6rem;
+      margin-bottom: 1rem;
+      color: #1e4e6c;
+    }
+    .article-full h3 {
+      font-size: 1.4rem;
+      margin: 1.5rem 0 0.8rem;
+      color: #2c5f7a;
+    }
+    .article-full p {
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+      color: #234c66;
+    }
+    .article-full ul {
+      margin: 1rem 0 1rem 1.8rem;
+    }
+    .article-full li {
+      margin: 0.5rem 0;
+    }
+    .keyword-link {
+      font-weight: 700;
+      text-decoration: underline;
+      color: #e67e22;
+    }
+    .keyword-link:hover {
+      color: #b95d0e;
+    }
+    .callout {
+      background: #fef5e8;
+      border-left: 5px solid #e67e22;
+      padding: 1rem 1.8rem;
+      border-radius: 16px;
+      margin: 1.8rem 0;
+    }
+    footer {
+      background: #0b2b3b;
+      color: #cddfe7;
+      padding: 2.5rem 0;
+      margin-top: 2rem;
+      text-align: center;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+    @media (max-width: 750px) {
+      .hero-text h1 { font-size: 2rem; }
+      .nav-flex { flex-direction: column; align-items: flex-start; }
+      .nav-links { flex-wrap: wrap; gap: 1rem; }
+      .container { padding: 0 20px; }
+      .article-full { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-flex">
+    <div class="logo">
+      <a href="https://crfscpracticetest.com/">CRFSC<span>PracticeTest</span></a>
+    </div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Practice Exams</a>
+      <a href="#">Study Guide</a>
+      <a href="#">Cheatsheet</a>
+      <a href="#">Contact</a>
+      <a href="#" class="btn-outline-light">Start Free</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <!-- Hero section with exact hyperlink: CRFSC Practice Test -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Canada’s #1 Free <span class="hero-highlight"><a href="https://crfscpracticetest.com/" style="color:#e67e22; text-decoration: none; border-bottom: 2px solid #ffb347;">CRFSC Practice Test</a></span> Platform</h1>
+        <p>Pass your PAL / RPAL written exam on the first try with 700+ questions, full mock exams, and detailed explanations — 100% free, no sign-up, no hidden fees.</p>
+        <div class="hero-stats">
+          <div class="stat"><div class="stat-num">700+</div><div>Practice Qs</div></div>
+          <div class="stat"><div class="stat-num">11</div><div>Full Mock Exams</div></div>
+          <div class="stat"><div class="stat-num">9</div><div>Topic Tests</div></div>
+        </div>
+        <div class="hero-buttons">
+          <a href="#" class="btn-primary"><i class="fas fa-graduation-cap"></i> Start Practice Test</a>
+          <a href="#" class="btn-secondary"><i class="fas fa-book-open"></i> Study Guide</a>
+        </div>
+      </div>
+      <div style="flex:0.8; text-align:center;">
+        <i class="fas fa-shield-alt" style="font-size: 8rem; color:#e67e22; opacity:0.8;"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature cards: what we offer -->
+  <div class="container">
+    <h2 class="section-title">What You'll Get – Completely Free</h2>
+    <div class="cards-grid">
+      <div class="card"><i class="fas fa-file-alt"></i><h3>700+ Questions</h3><p>Based on official CFSC/CRFSC curriculum, updated for 2026.</p></div>
+      <div class="card"><i class="fas fa-tachometer-alt"></i><h3>Full Mock Exams</h3><p>5 Combined PAL, 3 CRFSC, 3 CFSC — real exam timing & format.</p></div>
+      <div class="card"><i class="fas fa-chalkboard-teacher"></i><h3>Detailed Explanations</h3><p>Learn why each answer is correct and reinforce safety principles.</p></div>
+      <div class="card"><i class="fas fa-file-pdf"></i><h3>Cheatsheet & Guide</h3><p>Quick reference & plain-language study materials for rapid learning.</p></div>
+    </div>
+  </div>
+
+  <!-- 1000+ WORDS PROFESSIONAL ARTICLE (including mission, guides, editorial) -->
+  <div class="container">
+    <div class="article-full">
+      <h2 style="margin-top:0;">Master the Canadian Firearms Safety Course: Your Ultimate Prep Guide</h2>
+      <p>Obtaining your Possession and Acquisition Licence (PAL) or Restricted PAL (RPAL) is a significant milestone for sport shooters, hunters, and firearms enthusiasts across Canada. However, the official written examination can feel daunting even after completing the CFSC or CRFSC with a certified instructor. That's where <strong><a href="https://crfscpracticetest.com/" class="keyword-link">CRFSC Practice Test</a></strong> becomes an essential tool — bridging the gap between classroom learning and exam-day confidence. Our mission is rooted in accessibility: high-quality exam preparation should never require a costly prep course or a credit card.</p>
+
+      <h2>Why Practice Tests Matter for PAL/RPAL Success</h2>
+      <p>The official CFSC and CRFSC exams test not only basic firearm safety rules but also core legal knowledge from the Firearms Act and Criminal Code of Canada. Many candidates struggle not with safe handling concepts, but with nuanced regulations, storage/transportation laws, and restricted/prohibited classifications. Research among firearms students shows that repeated exposure to realistic practice questions dramatically improves retention and reduces test anxiety. Our platform offers 11 full-length mock exams that simulate the real environment, including timers and passing-score analytics.</p>
+
+      <h3>What Does Our Free Platform Include?</h3>
+      <p>We’ve built a complete ecosystem to ensure you feel prepared when you sit for the official exam. Our question bank contains over 700 unique <strong>CRFSC and CFSC practice questions</strong> spread across nine topic-specific modules: firearm safety, ammunition, operating actions, safe storage, transportation, display, restricted firearms rules, prohibited devices, and licensing procedures. Each question comes with an in-depth explanation, clarifying why the correct answer is right and dissecting common misconceptions. Additionally, our “cheatsheet” consolidates high-yield facts like barrel length limits, ATT conditions, and ammunition mismatching hazards — all at a glance.</p>
+
+      <h3>Editorial Standards & Accuracy Commitment</h3>
+      <p>CRFSCPracticeTest.com takes accuracy seriously. We are not an official government body, but we treat content verification as a core responsibility. Every question is drafted based on official RCMP curriculum and cross-referenced with the Firearms Act, Criminal Code, and regulations updated for the 2026 exam cycle. Our team — consisting of PAL/RPAL holders and firearms educators — reviews each item to ensure it reflects current law. If any discrepancy is discovered, we correct it promptly. This dedication has made us Canada's most trusted free resource for firearms safety exam preparation.</p>
+
+      <div class="callout">
+        <i class="fas fa-lightbulb" style="margin-right: 12px; color:#e67e22;"></i> <strong>Pro Tip:</strong> The official CFSC/CRFSC courses provide foundational knowledge, but repeated practice with our full-length exams builds both speed and accuracy. Aim for at least 85% on mock tests before your real exam.
+      </div>
+
+      <h3>How to Maximize Your Study Routine</h3>
+      <p>Our data shows that students who alternate between topic-specific tests and comprehensive mock exams perform the best. Start with our CFSC-only or CRFSC-only assessments to understand your weak areas — maybe ammunition identification or storage regulations need work. Then move to the Combined PAL exams (5 total), which replicate the real 50-question format. The detailed answer explanations not only teach material but also instill the mindset of a safe, law-abiding firearms owner. We recommend studying the quick-reference cheatsheet 20 minutes before your exam to reinforce key facts.</p>
+
+      <h3>Accessibility Without Barriers</h3>
+      <p>Unlike commercial test prep services that charge $50 or more, we believe firearms safety education should be accessible to every future licence holder. That's why there is <strong>no sign-up, no paywall, and no email requirement</strong>. You can instantly access every resource on <a href="https://crfscpracticetest.com/" class="keyword-link">CRFSC Practice Test</a> — from the first practice question to the last. We also support mobile devices, so you can study on your commute, during lunch breaks, or at the range. Our platform is proudly Canadian, designed to empower responsible gun ownership through knowledge and transparency.</p>
+
+      <h2>Who We Are & Our Editorial Promise</h2>
+      <p>We are a dedicated team of firearms safety enthusiasts, educators, and web developers who have personally navigated the PAL/RPAL licensing process. Our platform is not affiliated with the RCMP or any Chief Firearms Office; we are an independent supplementary resource created for fellow Canadians. However, our commitment to quality remains absolute. Our content follows a multi-step review process — referencing official course materials, updating for legislative changes, and verifying each explanation. If you ever spot an error or outdated regulation, our contact page is open for feedback, and we will act swiftly. Accuracy is not just a standard; it's our reputation.</p>
+
+      <h3>Key Topics Covered on the CRFSC Exam</h3>
+      <p>The Canadian Restricted Firearms Safety Course has additional components beyond the non-restricted CFSC. Students must demonstrate knowledge of ATT (Authorization to Transport), safe handling of handguns and restricted long guns, prohibited devices, and range-specific protocols. Our question bank includes detailed scenarios on ATT conditions, legal storage for restricted firearms (trigger locks, locked containers), prohibited ammunition magazines, and transportation rules that differ from non-restricted. Integrated within our 700+ questions are targeted drills to solidify these concepts.</p>
+
+      <h3>Exam Strategy Guide & Passing Score Analysis</h3>
+      <p>The official CFSC written exam requires a minimum score of 80% (32 out of 40) for the non-restricted portion, and the CRFSC demands an 80% on the restricted supplement as well. Using our platform’s performance dashboard (even without login), you can track your progress across each mock test. We recommend studying until you consistently score 90% or higher on our Combined PAL exams — that margin of safety accounts for exam day pressure. Our included “exam strategy guide” covers common mistakes, time management tips, and how to handle ambiguous questions about legal wording. Remember: practice tests on this site do not guarantee a pass, but they massively tilt the odds in your favor.</p>
+
+      <div class="callout">
+        <i class="fas fa-exclamation-triangle" style="margin-right: 12px;"></i> <strong>Important Note:</strong> While we provide the best free practice resources, they do not replace the mandatory in-person CFSC/CRFSC course with an accredited instructor. You must complete the official hands-on training to be eligible for your licence. Our tests are supplementary study tools to build confidence and reinforce theory.
+      </div>
+
+      <h2>Join Thousands of Confident PAL/RPAL Candidates</h2>
+      <p>Since launching, <strong><a href="https://crfscpracticetest.com/" class="keyword-link">CRFSC Practice Test</a></strong> has become Canada's leading free online hub for exam preparation. Our growing community trusts us for up-to-date content, realistic practice, and an ad-free learning environment. Whether you’re aiming for a restricted PAL for target shooting or a standard PAL for hunting, investing time in deliberate practice will make your exam experience smooth. Start with a topic test today, review your weakest domain, and then challenge yourself with a full-length mock exam under timed conditions.</p>
+
+      <p>Remember: safe and responsible firearms ownership begins with education. We are proud to support your journey toward earning your licence — and we’ll be with you every step of the way, completely free. Good luck on your exam, and stay safe!</p>
+      <p style="font-style: italic; margin-top: 1rem;">— The CRFSCPracticeTest.com Team</p>
+    </div>
+  </div>
+
+  <!-- helpful resources section matching original mention -->
+  <div class="container">
+    <div style="background: #eef2fa; border-radius: 28px; padding: 2rem; margin: 1.5rem 0 1rem;">
+      <h3 style="font-size: 1.8rem; margin-bottom: 0.75rem;">📘 Helpful Resources & What’s Next</h3>
+      <p>We offer more than practice questions. Access our comprehensive study guides, downloadable cheatsheets, exam strategy tips, and full-length mock exams that mimic official testing conditions. Bookmark <strong><a href="https://crfscpracticetest.com/" style="color:#d45d1a; font-weight:700;">CRFSC Practice Test official homepage</a></strong> and start your preparation now. No sign-up, no hidden cost — just Canada's most trusted free exam prep for PAL and RPAL.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.2rem;">
+        <span style="background: white; border-radius: 40px; padding: 0.4rem 1rem;"><i class="fas fa-check-circle" style="color:#e67e22;"></i> 2026 Curriculum Ready</span>
+        <span style="background: white; border-radius: 40px; padding: 0.4rem 1rem;"><i class="fas fa-check-circle" style="color:#e67e22;"></i> RPAL Restricted Drills</span>
+        <span style="background: white; border-radius: 40px; padding: 0.4px 1rem;"><i class="fas fa-check-circle" style="color:#e67e22;"></i> Free Mobile Friendly</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="logo" style="justify-content: center; display: flex; margin-bottom: 1rem;">
+      <a href="https://crfscpracticetest.com/" style="color:white; font-size:1.5rem;">CRFSC<span style="color:#ffb347;">PracticeTest</span></a>
+    </div>
+    <p style="max-width: 700px; margin: 0 auto;">Independent educational resource — not affiliated with RCMP, any Chief Firearms Office, or official course providers. Practice tests are supplements to the mandatory safety course.</p>
+    <div class="footer-links">
+      <a href="#" style="color:#cddfe7;">Privacy Policy</a>
+      <a href="#" style="color:#cddfe7;">Terms of Use</a>
+      <a href="#" style="color:#cddfe7;">Contact & Corrections</a>
+      <a href="#" style="color:#cddfe7;">About Us</a>
+    </div>
+    <p style="margin-top: 1.5rem;">© 2026 CRFSCPracticeTest.com — Canada’s free exam prep for safe firearms licensing.</p>
+  </div>
+</footer>
+
+<!-- simple JS for dynamic hover / no heavy dependencies, just for professionalism -->
+<script>
+  (function() {
+    // simple console greeting + any optional interactive effect
+    console.log("CRFSC Practice Test — free PAL/RPAL prep. Ace your exam!");
+    // add smooth anchor emphasis for keyword links (exact hyperlinks highlighted)
+    const keywordAnchors = document.querySelectorAll('.keyword-link, .hero-highlight a');
+    keywordAnchors.forEach(anchor => {
+      anchor.addEventListener('mouseenter', () => {
+        anchor.style.opacity = '0.85';
+      });
+      anchor.addEventListener('mouseleave', () => {
+        anchor.style.opacity = '1';
+      });
+    });
+  })();
+</script>
+</body>
+</html>
